@@ -42,7 +42,7 @@ AI한테 폰트를 물어보면 늘 주아체, 도현체 같은 비슷한 폰트
 
 아래 링크를 눌러 다운로드하세요. **압축을 풀지 말고 zip 그대로** 두세요. 스킬 4개가 한 파일에 다 들어 있어요.
 
-- [kr-font-skill-plugin.zip](https://github.com/lilykwon/kr-font-skill/raw/main/dist/kr-font-skill-plugin.zip)
+- [kr-font-skill-plugin.zip](https://github.com/lilykwon/kr-font-skill/releases/latest/download/kr-font-skill-plugin.zip)
 
 ### 2. 플러그인 올리기
 
@@ -95,7 +95,7 @@ ChatGPT는 아직 이 스킬을 바로 설치하는 기능이 없어서, **프�
 
 아래 링크를 눌러 다운로드하세요. **압축을 풀지 말고 zip 그대로** 두세요. Claude와 같은 파일이고, 스킬 4개가 한 파일에 다 들어 있어요.
 
-- [kr-font-skill-plugin.zip](https://github.com/lilykwon/kr-font-skill/raw/main/dist/kr-font-skill-plugin.zip)
+- [kr-font-skill-plugin.zip](https://github.com/lilykwon/kr-font-skill/releases/latest/download/kr-font-skill-plugin.zip)
 
 ### 2. Skills 화면 열기
 
